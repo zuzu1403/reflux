@@ -1,0 +1,73 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Reflux",
+  "version": "1.1.1",
+  "identifier": "com.reflux.music",
+  "build": {
+    "frontendDist": "../ui/build",
+    "devUrl": "http://localhost:5183",
+    "beforeDevCommand": "pnpm dev",
+    "beforeBuildCommand": "pnpm build"
+  },
+  "app": {
+    "windows": [
+      {
+        "create": false,
+        "title": "Reflux",
+        "width": 1200,
+        "height": 800,
+        "minWidth": 640,
+        "minHeight": 620,
+        "resizable": true,
+        "fullscreen": false,
+        "visible": false,
+        "decorations": false,
+        "transparent": true,
+        "dragDropEnabled": false
+      }
+    ],
+    "macOSPrivateApi": true,
+    "security": {
+      "csp": null,
+      "assetProtocol": {
+        "enable": true,
+        "scope": []
+      }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "category": "Music",
+    "publisher": "Zu",
+    "copyright": "Copyright © 2026 Zu. All rights reserved.",
+    "shortDescription": "Reflux — Personal Liquid Glass Music Player",
+    "longDescription": "Reflux — Personal Liquid Glass Music Player, designed and remade by Zu.",
+    "targets": ["nsis", "deb", "rpm", "appimage"],
+    "createUpdaterArtifacts": false,
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser"
+      }
+    },
+    "icon": [
+      "icons/icon-2.png",
+      "icons/32x32.png",
+      "icons/64x64.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "android": {
+      "debugApplicationIdSuffix": ".debug"
+    },
+    "linux": {
+      "deb": {
+        "depends": ["libwebkit2gtk-4.1-0", "libmpv2", "libc6 (>= 2.39)"]
+      },
+      "rpm": {
+        "depends": ["libappindicator-gtk3", "mpv-libs"]
+      }
+    }
+  }
+}

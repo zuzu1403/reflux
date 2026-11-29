@@ -1,0 +1,12 @@
+{
+  "latestVersion": "1.1.1",
+  "build": 10,
+  "releaseName": "Reflux Stable v1.1.1",
+  "features": [
+    "Chỉnh sửa phần thống kê lịch sử nghe nhạc"
+  ],
+  "fixes": [
+    "Tối ưu hiệu năng"
+  ],
+  "downloadUrl": "https://github.com/zuzu1403/reflux-releases/releases/latest/download/Reflux-Setup.exe"
+}

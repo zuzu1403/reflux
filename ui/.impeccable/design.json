@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-20T22:31:30+07:00",
+  "title": "Design System: Reflux",
+  "extensions": {
+    "colorMeta": {
+      "ink-obsidian": {
+        "role": "primary",
+        "displayName": "Obsidian Ink",
+        "canonical": "#111114",
+        "tonalRamp": ["#09090b", "#111114", "#1f1f26", "#353540", "#525260", "#7c7c8c", "#b4b4c0", "#e9e9ef"]
+      },
+      "electric-lime": {
+        "role": "primary",
+        "displayName": "Electric Lime",
+        "canonical": "#d4f258",
+        "tonalRamp": ["#242e07", "#42550d", "#6a8816", "#98be26", "#c2e444", "#d4f258", "#e6f898", "#f6fde0"]
+      },
+      "pearl-canvas": {
+        "role": "neutral",
+        "displayName": "Pearl Canvas",
+        "canonical": "#f5f5f7",
+        "tonalRamp": ["#202026", "#3f3f49", "#646472", "#8d8d9b", "#b6b6c2", "#d8d8e0", "#ececf1", "#f5f5f7"]
+      },
+      "pure-surface": {
+        "role": "neutral",
+        "displayName": "Pure Surface",
+        "canonical": "#ffffff",
+        "tonalRamp": ["#1f1f24", "#404048", "#686872", "#94949e", "#bebec6", "#dedee4", "#f2f2f5", "#ffffff"]
+      },
+      "midnight-canvas": {
+        "role": "neutral",
+        "displayName": "Midnight Canvas",
+        "canonical": "#0d0d11",
+        "tonalRamp": ["#07070a", "#0d0d11", "#16161f", "#242432", "#3a3a4e", "#616178", "#9d9db2", "#e2e2ec"]
+      },
+      "charcoal-card": {
+        "role": "neutral",
+        "displayName": "Charcoal Card",
+        "canonical": "#14141b",
+        "tonalRamp": ["#0b0b10", "#14141b", "#1f1f2a", "#303040", "#4b4b60", "#727289", "#a9a9bc", "#e6e6ef"]
+      },
+      "muted-slate": {
+        "role": "neutral",
+        "displayName": "Muted Slate",
+        "canonical": "#6b7280",
+        "tonalRamp": ["#1f2229", "#343944", "#4b515f", "#6b7280", "#89909e", "#aeb4bf", "#d5d8df", "#f1f2f5"]
+      },
+      "mist-silver": {
+        "role": "neutral",
+        "displayName": "Mist Silver",
+        "canonical": "#9ca3af",
+        "tonalRamp": ["#25282e", "#3d414a", "#595e6a", "#787f8c", "#9ca3af", "#bdc2cc", "#dce0e6", "#f4f5f7"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero greetings and fullscreen track titles." },
+      "headline": { "displayName": "Headline", "purpose": "Now Playing titles and section headings." },
+      "title": { "displayName": "Title", "purpose": "Mini Player titles, feature cards, and drawer titles." },
+      "body": { "displayName": "Body", "purpose": "Filter chips, track rows, artist lines, and controls." },
+      "label": { "displayName": "Label", "purpose": "Uppercase panel headers, metadata tags, and tabular timers." }
+    },
+    "shadows": [
+      {
+        "name": "liquid-glass-light",
+        "value": "inset 0 1px 0 rgba(255,255,255,0.72), inset 1px 0 0 rgba(255,255,255,0.45), 0 12px 40px rgba(0,0,0,0.06)",
+        "purpose": "Primary frosted glass shells in Light Mode."
+      },
+      {
+        "name": "liquid-glass-dark",
+        "value": "inset 0 1px 0 rgba(255,255,255,0.16), inset 1px 0 0 rgba(255,255,255,0.08), 0 16px 48px rgba(0,0,0,0.44)",
+        "purpose": "Primary frosted glass shells in Dark Mode."
+      },
+      {
+        "name": "elevated-glass-play",
+        "value": "inset 0 1px 1px rgba(255,255,255,0.42), 0 10px 28px rgba(0,0,0,0.2), 0 0 26px oklch(0.66 0.16 var(--art-h) / 0.34)",
+        "purpose": "Elevated Play/Pause focal sphere with soft artwork aura."
+      }
+    ],
+    "motion": [
+      { "name": "ease-liquid", "value": "cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "Default slow liquid easing for UI transitions and reveals." },
+      { "name": "ease-liquid-settle", "value": "cubic-bezier(0.22, 1.06, 0.36, 1)", "purpose": "Subtle settle curve for sliding dock active indicator." },
+      { "name": "ease-snap", "value": "cubic-bezier(0.87, 0, 0.13, 1)", "purpose": "Signature Vinyl Folder lift, rotation, and 3D flap open curve." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "xl", "value": "1280px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Elevated Glass Play Button",
+      "kind": "button",
+      "refersTo": "button-play-elevated",
+      "description": "Primary circular frosted glass Play/Pause trigger with dome specular sheen and soft artwork glow.",
+      "html": "<button class=\"ds-play-btn\" aria-label=\"Play\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M8 5.14v13.72a1 1 0 0 0 1.52.85l10.6-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14Z\"/></svg></button>",
+      "css": ".ds-play-btn { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 56px; height: 56px; border-radius: 9999px; border: 1px solid rgba(255,255,255,0.4); color: #ffffff; cursor: pointer; background: linear-gradient(160deg, rgba(28,28,36,0.86) 0%, rgba(14,14,20,0.92) 100%); box-shadow: inset 0 1px 1px rgba(255,255,255,0.42), 0 10px 28px rgba(0,0,0,0.2), 0 0 24px rgba(168,85,247,0.32); transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1), opacity 500ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-play-btn:hover { transform: translateY(-1px) scale(1.05); } .ds-play-btn:active { transform: scale(0.95); } .ds-play-btn:focus-visible { outline: 2px solid #111114; outline-offset: 3px; }"
+    },
+    {
+      "name": "Frosted Transport Button",
+      "kind": "button",
+      "refersTo": "button-transport-glass",
+      "description": "Minimalist frosted glass circle for Previous / Next transport actions.",
+      "html": "<button class=\"ds-transport-btn\" aria-label=\"Next\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"5 4 15 12 5 20 5 4\" fill=\"currentColor\"/><line x1=\"19\" y1=\"5\" x2=\"19\" y2=\"19\"/></svg></button>",
+      "css": ".ds-transport-btn { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 9999px; border: 1px solid rgba(255,255,255,0.55); background: rgba(255,255,255,0.62); color: #111114; cursor: pointer; box-shadow: 0 6px 18px rgba(0,0,0,0.06), inset 0 1px 0 rgba(255,255,255,0.75); transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1), background-color 500ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-transport-btn:hover { transform: scale(1.06); background: rgba(255,255,255,0.85); } .ds-transport-btn:active { transform: scale(0.95); } .ds-transport-btn:focus-visible { outline: 2px solid #111114; outline-offset: 2px; }"
+    },
+    {
+      "name": "Mood Filter Pill Chip",
+      "kind": "chip",
+      "refersTo": "chip-active",
+      "description": "Home filter chips paired with a GPU-sliding active liquid pill.",
+      "html": "<div class=\"ds-chip-row\"><button class=\"ds-chip ds-chip-active\">Tất cả</button><button class=\"ds-chip\">Thư giãn</button><button class=\"ds-chip\">Nạp năng lượng</button></div>",
+      "css": ".ds-chip-row { display: inline-flex; gap: 8px; font-family: 'DM Sans Variable', sans-serif; } .ds-chip { border-radius: 9999px; padding: 6px 16px; font-size: 14px; font-weight: 500; border: 1px solid rgba(0,0,0,0.06); background: rgba(255,255,255,0.5); color: #404048; cursor: pointer; transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1), background-color 500ms cubic-bezier(0.22, 1, 0.36, 1), color 500ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-chip:hover { transform: translateY(-1px); background: rgba(255,255,255,0.88); color: #111114; } .ds-chip-active { border-color: transparent; background: #111114; color: #ffffff; font-weight: 600; box-shadow: 0 6px 18px rgba(17,17,20,0.2); } .ds-chip-active:hover { background: #111114; color: #ffffff; transform: none; }"
+    },
+    {
+      "name": "Vertical Floating Dock",
+      "kind": "nav",
+      "refersTo": "nav-dock-pill",
+      "description": "Centered vertical frosted glass navigation capsule with circular active indicator.",
+      "html": "<nav class=\"ds-dock\"><button class=\"ds-dock-item ds-dock-active\" aria-label=\"Home\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5Z\"/></svg></button><button class=\"ds-dock-item\" aria-label=\"Search\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"m20 20-3.5-3.5\"/></svg></button></nav>",
+      "css": ".ds-dock { display: inline-flex; flex-direction: column; gap: 6px; padding: 6px; border-radius: 9999px; border: 1px solid rgba(255,255,255,0.6); background: rgba(255,255,255,0.75); box-shadow: inset 0 1px 0 rgba(255,255,255,0.72), 0 12px 36px rgba(0,0,0,0.07); } .ds-dock-item { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 9999px; border: none; background: transparent; color: #52525b; cursor: pointer; transition: transform 400ms cubic-bezier(0.22, 1, 0.36, 1), background-color 400ms cubic-bezier(0.22, 1, 0.36, 1), color 400ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-dock-item:hover { transform: scale(1.08); background: rgba(0,0,0,0.06); color: #111114; } .ds-dock-active { background: #111114; color: #ffffff; box-shadow: 0 6px 20px rgba(17,17,20,0.24); } .ds-dock-active:hover { background: #111114; color: #ffffff; }"
+    },
+    {
+      "name": "Light Gradient Progress Bar",
+      "kind": "custom",
+      "refersTo": "card-glass-panel",
+      "description": "Sleek straight progress track glowing from artwork hue to white with a luminous orb playhead.",
+      "html": "<div class=\"ds-progress-wrap\"><div class=\"ds-progress-track\"><div class=\"ds-progress-fill\"></div></div><span class=\"ds-progress-orb\"></span></div>",
+      "css": ".ds-progress-wrap { position: relative; display: flex; align-items: center; width: 240px; height: 24px; cursor: pointer; } .ds-progress-track { width: 100%; height: 4px; border-radius: 9999px; background: rgba(0,0,0,0.1); overflow: hidden; transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-progress-wrap:hover .ds-progress-track { transform: scaleY(1.5); } .ds-progress-fill { width: 62%; height: 100%; border-radius: 9999px; background: linear-gradient(90deg, rgba(168,85,247,0.88) 0%, rgba(236,72,153,0.92) 64%, rgba(255,255,255,0.96) 100%); } .ds-progress-orb { position: absolute; left: 62%; width: 12px; height: 12px; border-radius: 9999px; background: #ffffff; transform: translateX(-50%); box-shadow: 0 0 10px rgba(255,255,255,0.92), 0 0 16px rgba(168,85,247,0.65), 0 2px 6px rgba(0,0,0,0.18); transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-progress-wrap:hover .ds-progress-orb { transform: translateX(-50%) scale(1.25); }"
+    },
+    {
+      "name": "Vinyl Folder Card",
+      "kind": "card",
+      "refersTo": "card-glass-panel",
+      "description": "Tactile 3D translucent folder exposing a right-offset vinyl disc with a 54% artist label.",
+      "html": "<div class=\"ds-vfolder\"><div class=\"ds-vfolder-back\"></div><div class=\"ds-vfolder-disc\"><div class=\"ds-vfolder-label\"></div></div><div class=\"ds-vfolder-flap\"></div></div>",
+      "css": ".ds-vfolder { position: relative; width: 128px; height: 122px; perspective: 900px; cursor: pointer; } .ds-vfolder-back { position: absolute; inset: 22px 2px 2px; border-radius: 14px; background: rgba(216,180,254,0.82); border: 1px solid rgba(255,255,255,0.65); } .ds-vfolder-disc { position: absolute; top: 0; left: calc(50% + 8px); width: 92px; height: 92px; margin-left: -46px; border-radius: 9999px; background: #0b0b10; box-shadow: 0 10px 24px rgba(0,0,0,0.4); transition: transform 650ms cubic-bezier(0.87, 0, 0.13, 1); display: flex; align-items: center; justify-content: center; } .ds-vfolder:hover .ds-vfolder-disc { transform: translate3d(0, -16px, 0) scale(1.04) rotate(42deg); } .ds-vfolder-label { width: 54%; height: 54%; border-radius: 9999px; background: linear-gradient(135deg, #c084fc, #f472b6); border: 1.5px solid rgba(255,255,255,0.55); } .ds-vfolder-flap { position: absolute; left: 0; right: 0; bottom: 0; height: 60%; border-radius: 12px; border: 1px solid rgba(255,255,255,0.65); background: linear-gradient(to bottom, rgba(221,214,254,0.22), rgba(233,213,255,0.45), rgba(245,208,254,0.72)); transform-origin: bottom center; transition: transform 650ms cubic-bezier(0.87, 0, 0.13, 1); } .ds-vfolder:hover .ds-vfolder-flap { transform: rotateX(-24deg) translate3d(0, 3px, 0); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Luminous Turntable",
+    "overview": "Reflux pairs weightless frosted Liquid Glass surfaces with the tactile warmth of physical vinyl records. A multi-stop ambient color mesh breathes gently beneath pearl-white translucent shells in Light Mode and obsidian-tinted glass in Dark Mode, allowing active track artwork to cast soft, unhurried color into the player horizon without overwhelming text contrast.\n\nEvery interaction obeys liquid physics: GPU-composited slides, smooth exponential scroll inertia, reversible 3D folder flaps, and an artwork-tinted Light Gradient progress bar. Restraint keeps the workspace breathable—surfaces stay calm so music typography, artist portraits, and synchronized karaoke lyrics take center stage.",
+    "keyCharacteristics": [
+      "Translucent frosted glass shells accented by crisp hairline top-left specular rims rather than heavy structural dividers.",
+      "High-contrast dual-theme accents: deep Obsidian ink in Light Mode and Electric Lime in Dark Mode, complemented by dynamic artwork hue (--art-h).",
+      "Tactile vinyl record geometry for collections (VinylFolderCard), mini-player turntables, and fullscreen album sleeves.",
+      "Strict 60fps+ compositor discipline: transform and opacity only, with zero stacked full-screen blur readbacks."
+    ],
+    "rules": [
+      {
+        "name": "The Artwork Aura Rule",
+        "body": "Dynamic album hue (--art-h) glows only inside the Now Playing horizon, Light Gradient progress bar, and active button halos—never tinting body text or muting legibility.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Clock Rule",
+        "body": "Every playback counter and duration readout enforces tabular-nums so seconds glide silently without horizontal jitter.",
+        "section": "typography"
+      },
+      {
+        "name": "The Single-Pass Blur Rule",
+        "body": "Never stack full-screen backdrop-blur over animated backgrounds or apply backdrop-blur to dozens of scrolling cards; reserve real backdrop blur for primary floating chrome (12px–24px max kernel).",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do animate strictly with GPU transform and opacity using --ease-liquid (cubic-bezier(0.22, 1, 0.36, 1)) for UI motion and --ease-snap (cubic-bezier(0.87, 0, 0.13, 1)) for Vinyl Folder mechanics.",
+      "Do give horizontal scrolling rails matching internal padding and negative margins (pt-10 pb-6 px-6 -mt-7 -mb-4 -mx-6) so rising vinyl discs and glows never clip.",
+      "Do keep animation-fill-mode: both on route and tab reveal keyframes to prevent frame-0 flicker."
+    ],
+    "donts": [
+      "Don't use transition-all or animate layout/paint properties (width, height, top, left, box-shadow, full-section filter: blur()).",
+      "Don't attach infinite @keyframes spin directly to :hover (prevents snapback on pointer leave); use reversible rotate() transitions on folders and rAF angle tracking on the Mini Player turntable.",
+      "Don't add text badges like PLAYLIST over the Vinyl Folder glass flap or box-frame the Mini Player single-line lyric ticker."
+    ]
+  }
+}
